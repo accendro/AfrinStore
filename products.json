@@ -7,6 +7,24 @@
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797268571544_i8p2.webp"
   },
   {
+    "id": "VEMS_291226_1427_TYS",
+    "in_stock": true,
+    "name": "Velvet fabric Shacket",
+    "price": 1650,
+    "original_price": "",
+    "sold": "",
+    "show_sold": "FALSE",
+    "type": "Men",
+    "sub_type": "Shacket",
+    "tags": "",
+    "keywords": "",
+    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532394243_lklm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532398679_b1zm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532402696_7w2g.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532410525_aw99.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532406912_3z7y.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532414292_k8nd.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532417731_nfep.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532421723_uss7.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532425292_rfum.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532428886_pxzh.webp",
+    "description": "Size | Chest | Length\n\nM | 42 | 27\nL | 44 | 28\nXL | 46 | 29\n\nProduct Details\n\n• Premium Velvet fabric\n• Soft, comfortable &amp; breathable material\n• Comfortable fit for everyday wear\n• Durable with long-lasting color\n• Perfect for casual wear, outings &amp; winter fashion\n\nPrice 1650 tk",
+    "colors": "Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532394243_lklm.webp, Lime|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532398679_b1zm.webp, Mustard|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532402696_7w2g.webp, Olive|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532414292_k8nd.webp, Charcoal|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532425292_rfum.webp",
+    "sizes": "M, L, XL",
+    "delivery_days": "3-5"
+  },
+  {
     "id": "COAC_171226_1815_RQ5",
     "in_stock": true,
     "name": "Combo - Ralph Lauren + Bhootcut",
@@ -41,24 +59,6 @@
     "colors": "Black shirt|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797509435000_5yir.webp, Blue shirt|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797509864745_ikmr.webp, Cadet Blue shirt|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797509438836_ynzg.webp",
     "sizes": "",
     "delivery_days": ""
-  },
-  {
-    "id": "VEMS_291226_1427_TYS",
-    "in_stock": true,
-    "name": "Velvet fabric Shacket",
-    "price": 1650,
-    "original_price": "",
-    "sold": "",
-    "show_sold": "FALSE",
-    "type": "Men",
-    "sub_type": "Shacket",
-    "tags": "",
-    "keywords": "",
-    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532394243_lklm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532398679_b1zm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532402696_7w2g.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532410525_aw99.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532406912_3z7y.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532414292_k8nd.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532417731_nfep.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532421723_uss7.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532425292_rfum.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532428886_pxzh.webp",
-    "description": "Size | Chest | Length\n\nM | 42 | 27\nL | 44 | 28\nXL | 46 | 29\n\nProduct Details\n\n• Premium Velvet fabric\n• Soft, comfortable &amp; breathable material\n• Comfortable fit for everyday wear\n• Durable with long-lasting color\n• Perfect for casual wear, outings &amp; winter fashion\n\nPrice 1650 tk",
-    "colors": "Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532394243_lklm.webp, Lime|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532398679_b1zm.webp, Mustard|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532402696_7w2g.webp, Olive|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532414292_k8nd.webp, Charcoal|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532425292_rfum.webp",
-    "sizes": "M, L, XL",
-    "delivery_days": "3-5"
   },
   {
     "id": "RAMS_291226_1432_IH8",
