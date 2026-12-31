@@ -51,7 +51,7 @@ const LINK_MAPS = "";
 //Default true, purchase event fires when order is confirmed
 // true  = AddPaymentInfo on checkout, real Purchase fires from CAPI when Confirmed
 // false = normal browser Purchase on checkout, Order_Confirmed fires from CAPI
-const PURCHASE_ON_CONFIRM = true;
+const PURCHASE_ON_CONFIRM = false;
 // ==========================================
 
 
