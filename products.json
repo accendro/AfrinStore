@@ -4,25 +4,7 @@
     "in_stock": true,
     "name": "Provided1st",
     "type": "Banner",
-    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797268571544_i8p2.webp"
-  },
-  {
-    "id": "VEMS_291226_1427_TYS",
-    "in_stock": true,
-    "name": "Velvet fabric Shacket",
-    "price": 1650,
-    "original_price": "",
-    "sold": "",
-    "show_sold": "TRUE",
-    "type": "All",
-    "sub_type": "Shacket",
-    "tags": "",
-    "keywords": "",
-    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532394243_lklm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532398679_b1zm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532402696_7w2g.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532410525_aw99.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532406912_3z7y.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532414292_k8nd.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532417731_nfep.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532421723_uss7.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532425292_rfum.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532428886_pxzh.webp",
-    "description": "Size | Chest | Length\n\nM | 42 | 27\nL | 44 | 28\nXL | 46 | 29\n\nProduct Details\n\n• Premium Velvet fabric\n• Soft, comfortable &amp; breathable material\n• Comfortable fit for everyday wear\n• Durable with long-lasting color\n• Perfect for casual wear, outings &amp; winter fashion\n\nPrice 1650 tk",
-    "colors": "Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532394243_lklm.webp, Lime|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532398679_b1zm.webp, Mustard|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532402696_7w2g.webp, Olive|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532414292_k8nd.webp, Charcoal|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532425292_rfum.webp",
-    "sizes": "M, L, XL",
-    "delivery_days": "3-5"
+    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798880280671_hbxz.webp"
   },
   {
     "id": "COAC_171226_1815_RQ5",
@@ -61,7 +43,7 @@
     "delivery_days": "3-5"
   },
   {
-    "id": "RAAS_311226_2019_HUO",
+    "id": "RAMS_291226_1432_IH8",
     "in_stock": true,
     "name": "Ralph Lauren shirt",
     "price": 560,
@@ -72,9 +54,9 @@
     "sub_type": "Shirt",
     "tags": "",
     "keywords": "",
-    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798727360790_jcdm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533373104_p01w.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533382116_qpf4.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726721136_sz1n.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798727365648_ci29.webp",
+    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726717215_qjbm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533280262_aqzq.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533266951_l7mq.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726713154_4ir8.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533393868_cyku.webp",
     "description": "**Ralph Lauren shirt&nbsp;**\n\nSize | Chest | Length\n\nM | 40 | 28\n\nL | 42 | 29\n\nXL | 44 | 30\n\nProduct Details\n\n• Premium quality soft twil fabric\n\n• Comfortable and breathable material\n\n• Regular fit cut – enhances an attractive body shape\n\n• Color guarantee\n\n• Perfect for both casual and party wear\n\nPrice 560 tk",
-    "colors": "Light Gray|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798727360790_jcdm.webp, Olive Green|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533382116_qpf4.webp, Brown|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533373104_p01w.webp, Ocean Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798727365648_ci29.webp, Maroon|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726721136_sz1n.webp",
+    "colors": "Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726713154_4ir8.webp, Mint Green|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533280262_aqzq.webp, Mustard|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533266951_l7mq.webp",
     "sizes": "M, L, XL",
     "delivery_days": ""
   },
@@ -97,7 +79,7 @@
     "delivery_days": "3-7"
   },
   {
-    "id": "RAMS_291226_1432_IH8",
+    "id": "RAAS_311226_2019_HUO",
     "in_stock": true,
     "name": "Ralph Lauren shirt",
     "price": 560,
@@ -108,11 +90,29 @@
     "sub_type": "Shirt",
     "tags": "",
     "keywords": "",
-    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726717215_qjbm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533280262_aqzq.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533266951_l7mq.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726713154_4ir8.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533393868_cyku.webp",
+    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798727360790_jcdm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533373104_p01w.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533382116_qpf4.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726721136_sz1n.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798727365648_ci29.webp",
     "description": "**Ralph Lauren shirt&nbsp;**\n\nSize | Chest | Length\n\nM | 40 | 28\n\nL | 42 | 29\n\nXL | 44 | 30\n\nProduct Details\n\n• Premium quality soft twil fabric\n\n• Comfortable and breathable material\n\n• Regular fit cut – enhances an attractive body shape\n\n• Color guarantee\n\n• Perfect for both casual and party wear\n\nPrice 560 tk",
-    "colors": "Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726713154_4ir8.webp, Mint Green|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533280262_aqzq.webp, Mustard|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533266951_l7mq.webp",
+    "colors": "Light Gray|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798727360790_jcdm.webp, Olive Green|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533382116_qpf4.webp, Brown|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533373104_p01w.webp, Ocean Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798727365648_ci29.webp, Maroon|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726721136_sz1n.webp",
     "sizes": "M, L, XL",
     "delivery_days": ""
+  },
+  {
+    "id": "VEMS_291226_1427_TYS",
+    "in_stock": true,
+    "name": "Velvet fabric Shacket",
+    "price": 1650,
+    "original_price": "",
+    "sold": "",
+    "show_sold": "TRUE",
+    "type": "All",
+    "sub_type": "Shacket",
+    "tags": "",
+    "keywords": "",
+    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532394243_lklm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532398679_b1zm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532402696_7w2g.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532410525_aw99.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532406912_3z7y.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532414292_k8nd.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532417731_nfep.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532421723_uss7.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532425292_rfum.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532428886_pxzh.webp",
+    "description": "Size | Chest | Length\n\nM | 42 | 27\nL | 44 | 28\nXL | 46 | 29\n\nProduct Details\n\n• Premium Velvet fabric\n• Soft, comfortable &amp; breathable material\n• Comfortable fit for everyday wear\n• Durable with long-lasting color\n• Perfect for casual wear, outings &amp; winter fashion\n\nPrice 1650 tk",
+    "colors": "Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532394243_lklm.webp, Lime|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532398679_b1zm.webp, Mustard|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532402696_7w2g.webp, Olive|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532414292_k8nd.webp, Charcoal|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532425292_rfum.webp",
+    "sizes": "M, L, XL",
+    "delivery_days": "3-5"
   },
   {
     "id": "RAAS_010127_0023_4NG",
