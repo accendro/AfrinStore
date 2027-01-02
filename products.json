@@ -3,19 +3,8 @@
     "id": "Banner_141226_2316_A0L",
     "in_stock": true,
     "name": "Provided1st",
-    "price": "",
-    "original_price": "",
-    "sold": "",
-    "show_sold": false,
     "type": "Banner",
-    "sub_type": "",
-    "tags": "",
-    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797268571544_i8p2.webp",
-    "description": "",
-    "colors": "",
-    "sizes": "",
-    "delivery_days": "",
-    "keywords": ""
+    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797268571544_i8p2.webp"
   },
   {
     "id": "VEMS_291226_1427_TYS",
@@ -24,16 +13,16 @@
     "price": 1650,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Shacket",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532394243_lklm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532398679_b1zm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532402696_7w2g.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532410525_aw99.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532406912_3z7y.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532414292_k8nd.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532417731_nfep.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532421723_uss7.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532425292_rfum.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532428886_pxzh.webp",
     "description": "Size | Chest | Length\n\nM | 42 | 27\nL | 44 | 28\nXL | 46 | 29\n\nProduct Details\n\n• Premium Velvet fabric\n• Soft, comfortable &amp; breathable material\n• Comfortable fit for everyday wear\n• Durable with long-lasting color\n• Perfect for casual wear, outings &amp; winter fashion\n\nPrice 1650 tk",
     "colors": "Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532394243_lklm.webp, Lime|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532398679_b1zm.webp, Mustard|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532402696_7w2g.webp, Olive|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532414292_k8nd.webp, Charcoal|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532425292_rfum.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "3-5",
-    "keywords": ""
+    "delivery_days": "3-5"
   },
   {
     "id": "COAC_171226_1815_RQ5",
@@ -42,16 +31,16 @@
     "price": 1499,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Combo",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797509435000_5yir.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797509415226_5ph5.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797509419285_9em7.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797509864745_ikmr.webp",
     "description": "Combo set&nbsp;\n&nbsp;• Ralph Lauren shirt&nbsp;&nbsp;• Bhootcut pant&nbsp;&nbsp;• No advance Full cash on&nbsp;\n...cotton fabrics shirt .",
     "colors": "Black Top|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797509435000_5yir.webp, White Top|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797509415226_5ph5.webp, Pink top|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797509419285_9em7.webp, Blue top|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797509864745_ikmr.webp",
     "sizes": "",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "SOAS_010127_0054_L8W",
@@ -60,16 +49,16 @@
     "price": 1499,
     "original_price": 1680,
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Combo",
     "tags": "Combo-3",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798743327416_djqz.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741429348_8cij.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741957276_ltb2.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741945653_nx1h.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741477107_strx.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741486446_u91e.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741482111_2mei.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741491315_kqcb.webp",
     "description": "Size | Chest | Length\n\nM | 40 | 28\n\nL | 42 | 29\n\nXL | 44 | 30\n\nProduct Details\n\n• Premium quality soft twil fabric\n\n• Comfortable and breathable material\n\n• Regular fit cut – enhances an attractive body shape\n\n• Color guarantee\n\n• Perfect for both casual and party wear",
     "colors": "White|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741477107_strx.webp, Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741486446_u91e.webp, Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741482111_2mei.webp, Navy Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741491315_kqcb.webp",
     "sizes": "M, L, XL, XXL",
-    "delivery_days": "3-5",
-    "keywords": ""
+    "delivery_days": "3-5"
   },
   {
     "id": "RAAS_311226_2019_HUO",
@@ -78,16 +67,34 @@
     "price": 560,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Shirt",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798727360790_jcdm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533373104_p01w.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533382116_qpf4.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726721136_sz1n.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798727365648_ci29.webp",
     "description": "**Ralph Lauren shirt&nbsp;**\n\nSize | Chest | Length\n\nM | 40 | 28\n\nL | 42 | 29\n\nXL | 44 | 30\n\nProduct Details\n\n• Premium quality soft twil fabric\n\n• Comfortable and breathable material\n\n• Regular fit cut – enhances an attractive body shape\n\n• Color guarantee\n\n• Perfect for both casual and party wear\n\nPrice 560 tk",
     "colors": "Light Gray|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798727360790_jcdm.webp, Olive Green|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533382116_qpf4.webp, Brown|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533373104_p01w.webp, Ocean Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798727365648_ci29.webp, Maroon|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726721136_sz1n.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
+  },
+  {
+    "id": "POAS_020127_1216_YUO",
+    "in_stock": true,
+    "name": "Polo shirt",
+    "price": 920,
+    "original_price": "",
+    "sold": "",
+    "show_sold": "TRUE",
+    "type": "All",
+    "sub_type": "Shirt",
+    "tags": "",
+    "keywords": "",
+    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798870253484_ndn8.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798870294539_prap.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798870290787_bdt5.webp",
+    "description": "**White /M/L/XL\tAvailable&nbsp;**\n**Beige M/L/XL\tAvailable&nbsp;**\n**Dark olive /M/XL Available**\n\n\n**Collar: White Contrast Collar**\n\n\n**Sleeve: Full Sleeve**\n\n\n**Cuffs: White Contrast Cuffs**\n\n\n**Closure: Front Button Closure**\n\n\n**Design: Minimal &amp; Premium**\n\n\n**Style: Smart Casual &amp; Formal Look**",
+    "colors": "Beige|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798870253484_ndn8.webp, White|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798870294539_prap.webp, Dark olive|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798870290787_bdt5.webp",
+    "sizes": "M, L, XL",
+    "delivery_days": "3-7"
   },
   {
     "id": "RAMS_291226_1432_IH8",
@@ -96,16 +103,16 @@
     "price": 560,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Shirt",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726717215_qjbm.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533280262_aqzq.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533266951_l7mq.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726713154_4ir8.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533393868_cyku.webp",
     "description": "**Ralph Lauren shirt&nbsp;**\n\nSize | Chest | Length\n\nM | 40 | 28\n\nL | 42 | 29\n\nXL | 44 | 30\n\nProduct Details\n\n• Premium quality soft twil fabric\n\n• Comfortable and breathable material\n\n• Regular fit cut – enhances an attractive body shape\n\n• Color guarantee\n\n• Perfect for both casual and party wear\n\nPrice 560 tk",
     "colors": "Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798726713154_4ir8.webp, Mint Green|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533280262_aqzq.webp, Mustard|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798533266951_l7mq.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "RAAS_010127_0023_4NG",
@@ -114,16 +121,16 @@
     "price": 560,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Shirt",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741429348_8cij.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741957276_ltb2.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741945653_nx1h.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741477107_strx.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741486446_u91e.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741482111_2mei.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741491315_kqcb.webp",
     "description": "Size | Chest | Length\n\nM | 40 | 28\n\nL | 42 | 29\n\nXL | 44 | 30\n\nProduct Details\n\n• Premium quality soft twil fabric\n\n• Comfortable and breathable material\n\n• Regular fit cut – enhances an attractive body shape\n\n• Color guarantee\n\n• Perfect for both casual and party wear",
     "colors": "White|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741477107_strx.webp, Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741486446_u91e.webp, Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741482111_2mei.webp, Navy Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798741491315_kqcb.webp",
     "sizes": "M, L, XL, XXL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "OXMS_291226_1658_NEO",
@@ -132,16 +139,16 @@
     "price": 550,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Shirt",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798542318749_y4wr.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798541944915_mjqs.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798541949059_c2tn.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798541952276_26zr.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798541955817_0tnx.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798541959866_4m9k.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798541963445_6c7u.webp",
     "description": "Solid shirt  Oxford fabric",
     "colors": "Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798541944915_mjqs.webp, Navy Blue|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798541949059_c2tn.webp, Green|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798541952276_26zr.webp, Brown|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798541955817_0tnx.webp, Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798541963445_6c7u.webp, Maroon|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798541959866_4m9k.webp, White|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798542318749_y4wr.webp",
     "sizes": "M, L, XL, 2XL, 3XL",
-    "delivery_days": "3-5",
-    "keywords": ""
+    "delivery_days": "3-5"
   },
   {
     "id": "HOAH_171226_1558_ILO",
@@ -150,16 +157,16 @@
     "price": 499,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Hoodie",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532024912_v5im.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501058937_nkj0.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797514865487_akk3.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532021045_8eo0.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1798532015710_u7jn.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797514878007_x5xh.webp",
     "description": "প্রিমিয়াম কোয়ালিটির  হুডি কালেকশন।\nফেব্রিক্সঃ ১০০% কটন ওয়ান সাইড ব্রাশ।\nকোয়ালিটিঃ ৩৫০ GSM ফেব্রিক্সঃ।\nইউজেবল ফর মেল এন্ড ফিমেল।\nসাইজ মেজারমেন্ট দেখে অর্ডার প্লেস করুন\n\nHoodie SIZE&nbsp;\nS - Length: 26\", Width: 38\"\nM -  Length: 27\", Width: 40\"\nL- Length: 28\", Width: 42\"\nXL-Lenght: 29\", Width: 44\"\nXXL-Lenght: 30\", Width: 46\"\n3XL-Lenght: 31\", Width: 48\"",
     "colors": "Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501058937_nkj0.webp",
     "sizes": "S, M, L, XL, XXL, 3XXL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "STAL_171226_1517_973",
@@ -168,16 +175,16 @@
     "price": 620,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Ladies Hoodie",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797498690654_7trc.webp",
     "description": "প্রিমিয়াম ফ্লিস কটন ফেব্রিক্সের স্টাইলিশ হুডি।\nসফট, আরামদায়ক ও ট্রেন্ডি লুকের এই হুডি শীতের ফ্যাশনের জন্য পারফেক্ট।\n\n📌 **Product Details**\n🧵 **ফেব্রিক্স:** প্রিমিয়াম ফ্লিস কটন&nbsp;300+-GSM\n🎨 **ডিজাইন:** স্পাইডার গ্রাফিক প্রিন্ট\n🧥 **নেক টাইপ:** হুডেড নেক\n✋ **স্লিভ:** ফুল স্লিভ\n👜 **পকেট:** ফ্রন্ট ক্যাঙ্গারু পকেট\n❄️ **কমফোর্ট:** সফট, উষ্ণ ও আরামদায়ক\n📏 **সাইজ:** M, L, XL\n\n**Size Measurement:**\n**M** = Chest: 36\" | Length: 26\"\n**L** = Chest: 38\" | Length: 27\"\n**XL** = Chest: 40\" | Length: 28\"",
     "colors": "Red|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797498690654_7trc.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "3-7",
-    "keywords": ""
+    "delivery_days": "3-7"
   },
   {
     "id": "STAL_171226_1558_A86",
@@ -186,16 +193,16 @@
     "price": 620,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Ladies Hoodie",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797500802484_5023.webp",
     "description": "প্রিমিয়াম ফ্লিস কটন ফেব্রিক্সের স্টাইলিশ হুডি।\nসফট, আরামদায়ক ও ট্রেন্ডি লুকের এই হুডি শীতের ফ্যাশনের জন্য পারফেক্ট।\n\n📌 **Product Details**\n🧵 **ফেব্রিক্স:** প্রিমিয়াম ফ্লিস কটন 300+-GSM\n🎨 **ডিজাইন:** স্পাইডার গ্রাফিক প্রিন্ট\n🧥 **নেক টাইপ:** হুডেড নেক\n✋ **স্লিভ:** ফুল স্লিভ\n👜 **পকেট:** ফ্রন্ট ক্যাঙ্গারু পকেট\n❄️ **কমফোর্ট:** সফট, উষ্ণ ও আরামদায়ক\n📏 **সাইজ:** M, L, XL\n\n**Size Measurement:**\n**M** = Chest: 36\" | Length: 26\"\n**L** = Chest: 38\" | Length: 27\"\n**XL** = Chest: 40\" | Length: 28\"",
     "colors": "Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797500802484_5023.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "STAL_171226_1558_VF5",
@@ -204,16 +211,16 @@
     "price": 620,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Ladies Hoodie",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797499624958_u00z.webp",
     "description": "প্রিমিয়াম ফ্লিস কটন ফেব্রিক্সের স্টাইলিশ হুডি।\nসফট, আরামদায়ক ও ট্রেন্ডি লুকের এই হুডি শীতের ফ্যাশনের জন্য পারফেক্ট।\n\n📌 **Product Details**\n🧵 **ফেব্রিক্স:** প্রিমিয়াম ফ্লিস কটন&nbsp;300+-GSM\n🎨 **ডিজাইন:** স্পাইডার গ্রাফিক প্রিন্ট\n🧥 **নেক টাইপ:** হুডেড নেক\n✋ **স্লিভ:** ফুল স্লিভ\n👜 **পকেট:** ফ্রন্ট ক্যাঙ্গারু পকেট\n❄️ **কমফোর্ট:** সফট, উষ্ণ ও আরামদায়ক\n📏 **সাইজ:** M, L, XL\n\n**Size Measurement:**\n**M** = Chest: 36\" | Length: 26\"\n**L** = Chest: 38\" | Length: 27\"\n**XL** = Chest: 40\" | Length: 28\"",
     "colors": "Pink|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797499624958_u00z.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "STAL_171226_1558_B93",
@@ -222,16 +229,16 @@
     "price": 620,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Ladies Hoodie",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797500795284_o4ey.webp",
     "description": "প্রিমিয়াম ফ্লিস কটন ফেব্রিক্সের স্টাইলিশ হুডি।\nসফট, আরামদায়ক ও ট্রেন্ডি লুকের এই হুডি শীতের ফ্যাশনের জন্য পারফেক্ট।\n\n📌 **Product Details**\n🧵 **ফেব্রিক্স:** প্রিমিয়াম ফ্লিস কটন 300+-GSM\n🎨 **ডিজাইন:** স্পাইডার গ্রাফিক প্রিন্ট\n🧥 **নেক টাইপ:** হুডেড নেক\n✋ **স্লিভ:** ফুল স্লিভ\n👜 **পকেট:** ফ্রন্ট ক্যাঙ্গারু পকেট\n❄️ **কমফোর্ট:** সফট, উষ্ণ ও আরামদায়ক\n📏 **সাইজ:** M, L, XL\n\n**Size Measurement:**\n**M** = Chest: 36\" | Length: 26\"\n**L** = Chest: 38\" | Length: 27\"\n**XL** = Chest: 40\" | Length: 28\"",
     "colors": "Red|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797500795284_o4ey.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "STAL_171226_1558_FU6",
@@ -240,16 +247,16 @@
     "price": 620,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Ladies Hoodie",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797499633863_u32w.webp",
     "description": "প্রিমিয়াম ফ্লিস কটন ফেব্রিক্সের স্টাইলিশ হুডি।\nসফট, আরামদায়ক ও ট্রেন্ডি লুকের এই হুডি শীতের ফ্যাশনের জন্য পারফেক্ট।\n\n📌 **Product Details**\n🧵 **ফেব্রিক্স:** প্রিমিয়াম ফ্লিস কটন&nbsp;300+-GSM\n🎨 **ডিজাইন:** স্পাইডার গ্রাফিক প্রিন্ট\n🧥 **নেক টাইপ:** হুডেড নেক\n✋ **স্লিভ:** ফুল স্লিভ\n👜 **পকেট:** ফ্রন্ট ক্যাঙ্গারু পকেট\n❄️ **কমফোর্ট:** সফট, উষ্ণ ও আরামদায়ক\n📏 **সাইজ:** M, L, XL\n\n**Size Measurement:**\n**M** = Chest: 36\" | Length: 26\"\n**L** = Chest: 38\" | Length: 27\"\n**XL** = Chest: 40\" | Length: 28\"",
     "colors": "Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797499633863_u32w.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "STAL_171226_1558_U3H",
@@ -258,16 +265,16 @@
     "price": 620,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Ladies Hoodie",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797500810277_aqax.webp",
     "description": "প্রিমিয়াম ফ্লিস কটন ফেব্রিক্সের স্টাইলিশ হুডি।\nসফট, আরামদায়ক ও ট্রেন্ডি লুকের এই হুডি শীতের ফ্যাশনের জন্য পারফেক্ট।\n\n📌 **Product Details**\n🧵 **ফেব্রিক্স:** প্রিমিয়াম ফ্লিস কটন 300+-GSM\n🎨 **ডিজাইন:** স্পাইডার গ্রাফিক প্রিন্ট\n🧥 **নেক টাইপ:** হুডেড নেক\n✋ **স্লিভ:** ফুল স্লিভ\n👜 **পকেট:** ফ্রন্ট ক্যাঙ্গারু পকেট\n❄️ **কমফোর্ট:** সফট, উষ্ণ ও আরামদায়ক\n📏 **সাইজ:** M, L, XL\n\n**Size Measurement:**\n**M** = Chest: 36\" | Length: 26\"\n**L** = Chest: 38\" | Length: 27\"\n**XL** = Chest: 40\" | Length: 28\"",
     "colors": "White|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797500810277_aqax.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "STAL_171226_1558_PFY",
@@ -276,16 +283,16 @@
     "price": 620,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Ladies Hoodie",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797500818095_s0sj.webp",
     "description": "প্রিমিয়াম ফ্লিস কটন ফেব্রিক্সের স্টাইলিশ হুডি।\nসফট, আরামদায়ক ও ট্রেন্ডি লুকের এই হুডি শীতের ফ্যাশনের জন্য পারফেক্ট।\n\n📌 **Product Details**\n🧵 **ফেব্রিক্স:** প্রিমিয়াম ফ্লিস কটন 300+-GSM\n🎨 **ডিজাইন:** স্পাইডার গ্রাফিক প্রিন্ট\n🧥 **নেক টাইপ:** হুডেড নেক\n✋ **স্লিভ:** ফুল স্লিভ\n👜 **পকেট:** ফ্রন্ট ক্যাঙ্গারু পকেট\n❄️ **কমফোর্ট:** সফট, উষ্ণ ও আরামদায়ক\n📏 **সাইজ:** M, L, XL\n\n**Size Measurement:**\n**M** = Chest: 36\" | Length: 26\"\n**L** = Chest: 38\" | Length: 27\"\n**XL** = Chest: 40\" | Length: 28\"",
     "colors": "Off white|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797500818095_s0sj.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "HOAH_171226_1558_6U8",
@@ -294,16 +301,16 @@
     "price": 620,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Hoodie",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501213433_iu4s.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501077798_rb6j.webp",
     "description": "Gents Hoodie for Winter\n\n**Main Material: **Cotton\n**Fabrics: **Cotton\nPremium Quality\n**Fabrication: **320(+-)GSM\n**Sleeve: **Full Sleeve\n100% Export Quality Sewing\n\nSize- M, L, XL\n**M** - Chest 38 Length 28\n**L** - Chest: 40 Length 29&nbsp;\n**XL** - Chest 42 Length 30&nbsp;",
     "colors": "White|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501077798_rb6j.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "HOAH_171226_1558_1Y4",
@@ -312,16 +319,16 @@
     "price": 620,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Hoodie",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501206167_noqc.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501082901_g8tx.webp",
     "description": "Gents Hoodie for Winter\n\n**Main Material: **Cotton\n**Fabrics: **Cotton\nPremium Quality\n**Fabrication: **320(+-)GSM\n**Sleeve: **Full Sleeve\n100% Export Quality Sewing\n\nSize- M, L, XL\n**M** - Chest 38 Length 28\n**L** - Chest: 40 Length 29&nbsp;\n**XL** - Chest 42 Length 30&nbsp;",
     "colors": "Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501206167_noqc.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "HOAH_171226_1558_NLD",
@@ -330,16 +337,16 @@
     "price": 620,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Hoodie",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501198215_qm5q.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501089509_kpi5.webp",
     "description": "Gents Hoodie for Winter\n\n**Main Material: **Cotton\n**Fabrics: **Cotton\nPremium Quality\n**Fabrication: **320(+-)GSM\n**Sleeve: **Full Sleeve\n100% Export Quality Sewing\n\nSize- M, L, XL\n**M** - Chest 38 Length 28\n**L** - Chest: 40 Length 29&nbsp;\n**XL** - Chest 42 Length 30&nbsp;",
     "colors": "White|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501089509_kpi5.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   },
   {
     "id": "HOAH_171226_1558_CSV",
@@ -348,15 +355,15 @@
     "price": 620,
     "original_price": "",
     "sold": "",
-    "show_sold": true,
+    "show_sold": "TRUE",
     "type": "All",
     "sub_type": "Hoodie",
     "tags": "",
+    "keywords": "",
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501190424_zomq.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501094911_xuw0.webp",
     "description": "Gents Hoodie for Winter\n\n**Main Material: **Cotton\n**Fabrics: **Cotton\nPremium Quality\n**Fabrication: **320(+-)GSM\n**Sleeve: **Full Sleeve\n100% Export Quality Sewing\n\nSize- M, L, XL\n**M** - Chest 38 Length 28\n**L** - Chest: 40 Length 29&nbsp;\n**XL** - Chest 42 Length 30&nbsp;",
     "colors": "Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501094911_xuw0.webp",
     "sizes": "M, L, XL",
-    "delivery_days": "",
-    "keywords": ""
+    "delivery_days": ""
   }
 ]
